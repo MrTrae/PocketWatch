@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="forest_green">#163A2D</color>
+    <color name="beanstalk_green">#4CAF50</color>
+    <color name="antique_gold">#D4AF37</color>
+    <color name="parchment">#F5E6C8</color>
+    <color name="midnight_blue">#101C2C</color>
+    <color name="dark_brown">#3B2A1A</color>
+    <color name="crimson_red">#B83A3A</color>
+    <color name="ivory">#E8DCC4</color>
+    <color name="royal_purple">#814BEF</color>
+</resources>

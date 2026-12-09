@@ -1,0 +1,50 @@
+
+# ==========================================
+# PocketWatch - Version Control Exclusions
+# ==========================================
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# PocketWatch player data
+/python/profiles/
+
+# Study materials pending publication review
+/python/study_banks/
+/python/study_bank.json
+/android/app/src/main/assets/*.json
+
+# Android and Gradle generated files
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab
+
+# IDE configurations
+.idea/
+.vscode/
+*.iml
+
+# Archives and backups
+*.zip
+*.bak
+*.log
+
+# Credentials and sensitive configurations
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db

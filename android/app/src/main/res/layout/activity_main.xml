@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/forest_green">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="15dp"
+        android:gravity="center"
+        android:text="PocketWatch"
+        android:textColor="@color/antique_gold"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:fontFamily="serif" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="Jack and the Beanstalk"
+        android:textSize="28sp"
+        android:textColor="@color/ivory"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/selectedGuide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"
+        android:textColor="@color/royal_purple"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:text="No Study Guide Selected" />
+
+    <Button
+        android:id="@+id/startGameButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/button_selector"
+        android:backgroundTint="@null"
+        android:minHeight="56dp"
+        android:text="Start Game"
+        android:textAllCaps="false"
+        android:textColor="@color/dark_brown"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/loadGuideButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="0dp"
+        android:background="@drawable/button_selector"
+        android:backgroundTint="@null"
+        android:minHeight="56dp"
+        android:text="Load Study Guide"
+        android:textAllCaps="false"
+        android:textColor="@color/dark_brown"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/resultsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="0dp"
+        android:background="@drawable/button_selector"
+        android:backgroundTint="@null"
+        android:minHeight="56dp"
+        android:text="View Last Results"
+        android:textAllCaps="false"
+        android:textColor="@color/dark_brown"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

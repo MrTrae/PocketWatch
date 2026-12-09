@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/forest_green"
+    android:fillViewport="true"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Game Title -->
+        <TextView
+            android:id="@+id/gameTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:text="Jack and the Beanstalk"
+            android:textColor="@color/antique_gold"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+
+        <!-- Player Climbing Level -->
+        <TextView
+            android:id="@+id/climbLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Climbing Level: 0/20"
+            android:textColor="@color/antique_gold"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Beanstalk Climbing Progress -->
+        <ProgressBar
+            android:id="@+id/climbProgressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp"
+            android:max="20"
+            android:progress="0"
+            android:progressBackgroundTint="@color/midnight_blue"
+            android:progressTint="@color/beanstalk_green" />
+
+        <!-- Player Accuracy -->
+        <TextView
+            android:id="@+id/accuracyText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Accuracy: 0.0%"
+            android:textColor="@color/ivory"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- Study Question Container -->
+        <TextView
+            android:id="@+id/questionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/question_container"
+            android:gravity="center"
+            android:minHeight="120dp"
+            android:text="What is an Ansible inventory?"
+            android:textColor="@color/dark_brown"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Answer Choice A -->
+
+        <Button
+            android:id="@+id/answerButtonA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_selector"
+            android:backgroundTint="@null"
+            android:minHeight="56dp"
+            android:text="A. List of managed hosts"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_brown"
+            android:textSize="16sp" />
+
+        <!-- Answer Choice B -->
+
+        <Button
+            android:id="@+id/answerButtonB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_selector"
+            android:backgroundTint="@null"
+            android:minHeight="56dp"
+            android:text="B. Database management system"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_brown"
+            android:textSize="16sp" />
+
+        <!-- Answer Choice C -->
+
+        <Button
+            android:id="@+id/answerButtonC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_selector"
+            android:backgroundTint="@null"
+            android:minHeight="56dp"
+            android:text="C. Network firewall"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_brown"
+            android:textSize="16sp" />
+
+        <!-- Answer Choice D -->
+        <Button
+            android:id="@+id/answerButtonD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_selector"
+            android:backgroundTint="@null"
+            android:minHeight="56dp"
+            android:text="D. Operating system"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_brown"
+            android:textSize="16sp" />
+
+        <!-- Show Hint Button -->
+        <Button
+            android:id="@+id/hintButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/button_selector"
+            android:backgroundTint="@null"
+            android:minHeight="48dp"
+            android:text="Show Hint"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_brown"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Question Hint Display -->
+        <TextView
+            android:id="@+id/hintText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="Think about how Ansible organizes managed hosts."
+            android:textColor="@color/antique_gold"
+            android:textSize="16sp"
+            android:textStyle="italic"
+            android:visibility="gone" />
+
+        <!-- Answer Feedback -->
+        <TextView
+            android:id="@+id/feedbackText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="Correct! Jack climbs one level."
+            android:textColor="@color/beanstalk_green"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <!-- Answer Explanation -->
+        <TextView
+            android:id="@+id/explanationText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="An inventory defines the hosts that Ansible manages."
+            android:textColor="@color/ivory"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <!-- Next Question Button -->
+        <Button
+            android:id="@+id/nextQuestionButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/button_selector"
+            android:backgroundTint="@null"
+            android:minHeight="48dp"
+            android:text="Next Question"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_brown"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <!-- Return Home Button -->
+        <Button
+            android:id="@+id/returnHomeButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/button_selector"
+            android:backgroundTint="@null"
+            android:minHeight="48dp"
+            android:text="Return Home"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_brown"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
+
