@@ -34,6 +34,10 @@ public class GameActivity extends ComponentActivity {
     private ProgressBar climbProgressBar;
     private TextView accuracyText;
 
+    // Hint interface components
+    private Button hintButton;
+    private TextView hintText;
+
 
 
     // ==================================================
@@ -72,6 +76,14 @@ public class GameActivity extends ComponentActivity {
         // Connect answer feedback components
         feedbackText = findViewById(R.id.feedbackText);
         explanationText = findViewById(R.id.explanationText);
+
+        // Connect hint interface components
+        hintButton = findViewById(R.id.hintButton);
+        hintText = findViewById(R.id.hintText);
+
+        // Connect hint button listener
+        hintButton.setOnClickListener(v ->
+                displayHint());
 
 
         // Retrieve the previously selected study guide
@@ -368,6 +380,14 @@ public class GameActivity extends ComponentActivity {
             return;
         }
 
+        // Hide previous answer feedback
+        feedbackText.setVisibility(View.GONE);
+        explanationText.setVisibility(View.GONE);
+
+        // Reset previous question's hint
+        hintText.setVisibility(View.GONE);
+        hintText.setText("");
+
         // Retrieve the next question
         gameSession.nextQuestion();
 
@@ -393,5 +413,39 @@ public class GameActivity extends ComponentActivity {
         Log.i("PocketWatch", "Advanced to next question");
 
     } // End of advanceQuestion()
+
+    // ==================================================
+// HINT SYSTEM
+// ==================================================
+
+    private void displayHint() {
+
+        // Prevent hint usage after answering
+        if (questionAnswered || gameSession.isGameWon()) {
+
+            Log.w("PocketWatch", "Hint request blocked");
+
+            return;
+        }
+
+        // Retrieve the current question's hint
+        String hint = gameSession.getHint();
+
+        // Verify that a hint is available
+        if (hint == null || hint.trim().isEmpty()) {
+
+            hintText.setText("No hint available.");
+
+        } else {
+
+            hintText.setText("Hint: " + hint);
+        }
+
+        // Display the hint
+        hintText.setVisibility(View.VISIBLE);
+
+        Log.i("PocketWatch", "Hint displayed: " + hint);
+
+    } // End of displayHint()
 
 } // End of GameActivity class
