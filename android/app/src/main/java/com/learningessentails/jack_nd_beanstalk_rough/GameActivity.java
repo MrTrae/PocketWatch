@@ -12,6 +12,8 @@ import java.util.ArrayList;
 import androidx.activity.ComponentActivity;
 import android.view.View;
 import android.graphics.Color;
+import android.app.AlertDialog;
+
 
 public class GameActivity extends ComponentActivity {
 
@@ -304,7 +306,30 @@ public class GameActivity extends ComponentActivity {
             Log.i("PocketWatch",
                     "Correct answer: " +
                             gameSession.getCurrentQuestion().getDefinition());
+
+
         }
+
+            // Verify educational analytics
+            Log.i("PocketWatch",
+                    "Hints used: " + gameSession.getHintsUsed());
+
+            Log.i("PocketWatch",
+                    "Assisted correct answers: " +
+                            gameSession.getAssistedCorrectAnswers());
+
+            Log.i("PocketWatch",
+                    "Unassisted correct answers: " +
+                            gameSession.getUnassistedCorrectAnswers());
+
+            Log.i("PocketWatch",
+                    "Independent recall rate: " +
+                            gameSession.getIndependentRecallRate() + "%");
+
+            // Refresh gameplay statistics
+            updateGameStats();
+
+
 
 
         // Verify updated gameplay statistics
@@ -333,8 +358,17 @@ public class GameActivity extends ComponentActivity {
         answerButtonB.setEnabled(false);
         answerButtonC.setEnabled(false);
         answerButtonD.setEnabled(false);
-// Reveal the next question button
-        nextQuestionButton.setVisibility(View.VISIBLE);
+
+        // Determine whether the player has achieved victory
+        if (gameSession.isGameWon()) {
+
+            displayVictory();
+
+        } else {
+
+            nextQuestionButton.setVisibility(View.VISIBLE);
+
+        }
 
     } // End of handleAnswer()
 
@@ -420,11 +454,8 @@ public class GameActivity extends ComponentActivity {
 
     private void displayHint() {
 
-        // Prevent hint usage after answering
+        // Prevent hints after answering or reaching victory
         if (questionAnswered || gameSession.isGameWon()) {
-
-            Log.w("PocketWatch", "Hint request blocked");
-
             return;
         }
 
@@ -435,17 +466,50 @@ public class GameActivity extends ComponentActivity {
         if (hint == null || hint.trim().isEmpty()) {
 
             hintText.setText("No hint available.");
-
-        } else {
-
-            hintText.setText("Hint: " + hint);
+            hintText.setVisibility(View.VISIBLE);
+            return;
         }
 
+        // Record hint usage in the gameplay engine
+        gameSession.recordHintUsage();
+
         // Display the hint
+        hintText.setText(hint);
         hintText.setVisibility(View.VISIBLE);
 
-        Log.i("PocketWatch", "Hint displayed: " + hint);
+        // Verify hint analytics
+        Log.i("PocketWatch", "Hint displayed");
+
+        Log.i("PocketWatch",
+                "Total hints used: " + gameSession.getHintsUsed());
 
     } // End of displayHint()
+
+
+// ==================================================
+// VICTORY MANAGEMENT
+// ==================================================
+
+    private void displayVictory() {
+
+        Log.i("PocketWatch", "Victory achieved!");
+
+        Log.i("PocketWatch", gameSession.getSessionSummary());
+
+        // Prevent further gameplay
+        nextQuestionButton.setVisibility(View.GONE);
+        hintButton.setEnabled(false);
+
+        // Display final session results
+        new AlertDialog.Builder(this)
+                .setTitle("Victory! You reached the castle!")
+                .setMessage(gameSession.getSessionSummary())
+                .setCancelable(false)
+                .setPositiveButton("Return Home", (dialog, which) -> {
+                    finish();
+                })
+                .show();
+
+    } // End of displayVictory()
 
 } // End of GameActivity class
