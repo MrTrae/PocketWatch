@@ -13,13 +13,21 @@
         android:theme="@style/Theme.Jack_nd_Beanstalk_rough">
 
         <!-- NEW: Study Guide Selection Screen -->
-        <!-- Study Guide Activity -->
+        <!-- Study Guide Selection Screen -->
         <activity
             android:name=".GuideActivity"
             android:exported="false" />
+
+        <!-- Gameplay Screen -->
         <activity
             android:name=".GameActivity"
             android:exported="false" />
+
+        <!-- Study Session Results Screen -->
+        <activity
+            android:name=".ResultsActivity"
+            android:exported="false" />
+
         <!-- END NEW -->
 
         <!-- NEW: Study Guide Import Screen -->

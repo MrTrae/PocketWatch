@@ -87,6 +87,12 @@ public class GameActivity extends ComponentActivity {
         hintButton.setOnClickListener(v ->
                 displayHint());
 
+        // Connect Return Home button
+        Button returnHomeButton = findViewById(R.id.returnHomeButton);
+
+        // Return to the main menu
+        returnHomeButton.setOnClickListener(v -> finish());
+
 
         // Retrieve the previously selected study guide
         SharedPreferences preferences =
@@ -492,6 +498,9 @@ public class GameActivity extends ComponentActivity {
 
     private void displayVictory() {
 
+        // Save completed study session results
+        ResultsManager.saveResults(this, gameSession);
+
         Log.i("PocketWatch", "Victory achieved!");
 
         Log.i("PocketWatch", gameSession.getSessionSummary());
@@ -511,5 +520,7 @@ public class GameActivity extends ComponentActivity {
                 .show();
 
     } // End of displayVictory()
+
+
 
 } // End of GameActivity class

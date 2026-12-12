@@ -3,13 +3,14 @@ package com.learningessentails.jack_nd_beanstalk_rough;
 import java.util.ArrayList;
 import java.util.Collections;
 
+
 public class GameSession {
 
     // ==================================================
     // GAME CONFIGURATION
     // ==================================================
 
-    private static final int WIN_LEVEL = 20;
+    private static final int WIN_LEVEL = 3;
 
 
     // ==================================================

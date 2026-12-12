@@ -51,14 +51,23 @@ public class MainActivityJava extends ComponentActivity {
 // Chapter 3 successfully loaded 71 questions.
 // Navigate to the Study Guide Selection screen
         loadGuideButton.setOnClickListener(view -> {
-
             Intent intent = new Intent(
                     MainActivityJava.this,
                     GuideActivity.class
             );
-
             startActivity(intent);
         });
+
+        // Connect Results button
+        Button resultsButton = findViewById(R.id.resultsButton);
+        // Navigate to the study session results screen
+        resultsButton.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    MainActivityJava.this,
+                    ResultsActivity.class);
+            startActivity(intent);
+        });
+
     } // End of onCreate()
     // Restore the selected study guide
     @Override
