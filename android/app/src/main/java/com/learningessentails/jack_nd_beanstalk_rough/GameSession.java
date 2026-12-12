@@ -10,7 +10,7 @@ public class GameSession {
     // GAME CONFIGURATION
     // ==================================================
 
-    private static final int WIN_LEVEL = 3;
+    private static final int WIN_LEVEL = 20;
 
 
     // ==================================================

@@ -13,6 +13,8 @@ import java.util.ArrayList;
 public class GuideActivity extends ComponentActivity {
 
     private ArrayList<StudyGuide> studyGuides;
+    private BeanstalkView beanstalkView;
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
