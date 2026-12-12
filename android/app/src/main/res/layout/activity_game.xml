@@ -28,6 +28,14 @@
             android:textStyle="bold" />
 
 
+        <!-- Visual Beanstalk Progress Canvas -->
+        <com.learningessentails.jack_nd_beanstalk_rough.BeanstalkView
+            android:id="@+id/beanstalkView"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:layout_marginBottom="16dp" />
+
+
         <!-- Player Climbing Level -->
         <TextView
             android:id="@+id/climbLevel"
