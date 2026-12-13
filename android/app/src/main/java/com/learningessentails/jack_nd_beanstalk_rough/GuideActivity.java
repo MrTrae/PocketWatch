@@ -13,8 +13,6 @@ import java.util.ArrayList;
 public class GuideActivity extends ComponentActivity {
 
     private ArrayList<StudyGuide> studyGuides;
-    private BeanstalkView beanstalkView;
-
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -37,10 +35,11 @@ public class GuideActivity extends ComponentActivity {
             guideTitles.add(guide.getTitle());
         }
 
-        // Connect the titles to the ListView
+        // Connect titles to the custom PocketWatch list layout
         ArrayAdapter<String> adapter = new ArrayAdapter<>(
                 this,
-                android.R.layout.simple_list_item_1,
+                R.layout.study_guide_item,
+                R.id.studyGuideTitle,
                 guideTitles
         );
 
@@ -55,11 +54,17 @@ public class GuideActivity extends ComponentActivity {
 
                     // Access PocketWatch preferences
                     SharedPreferences preferences =
-                            getSharedPreferences("PocketWatchPrefs", MODE_PRIVATE);
+                            getSharedPreferences(
+                                    "PocketWatchPrefs",
+                                    MODE_PRIVATE
+                            );
 
                     // Save the selected study guide
                     preferences.edit()
-                            .putString("lastStudyGuide", selectedGuide.getFileName())
+                            .putString(
+                                    "lastStudyGuide",
+                                    selectedGuide.getFileName()
+                            )
                             .apply();
 
                     // Confirm the user's selection

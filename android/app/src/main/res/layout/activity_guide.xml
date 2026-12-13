@@ -5,6 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
+    android:background="@color/forest_green"
     android:padding="24dp">
 
     <!-- PocketWatch Title -->
@@ -12,7 +13,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="PocketWatch"
-        android:textSize="20sp"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/antique_gold"
         android:gravity="center"
         android:layout_marginBottom="15dp"/>
 
@@ -21,8 +24,9 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Select Study Guide"
-        android:textSize="28sp"
+        android:textSize="24sp"
         android:textStyle="bold"
+        android:textColor="@color/ivory"
         android:gravity="center"
         android:layout_marginBottom="30dp"/>
 
@@ -33,31 +37,43 @@
         android:text="Available Study Guides"
         android:textSize="18sp"
         android:textStyle="bold"
-        android:layout_marginBottom="10dp"/>
+        android:textColor="@color/antique_gold"
+        android:layout_marginBottom="15dp"/>
 
     <!-- Dynamically Loaded Study Guides -->
-
-    <!-- Import Study Guide Button -->
-
     <ListView
         android:id="@+id/studyGuideList"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:dividerHeight="1dp" />
+        android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"
+        android:listSelector="@android:color/transparent"/>
 
+    <!-- Import Study Guide Button -->
     <Button
         android:id="@+id/importGuideButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Import Study Guide"
-        android:enabled="false"/>
+        android:minHeight="56dp"
+        android:text="Import Study Guide (Coming Soon)"
+        android:textColor="@color/dark_brown"
+        android:textAllCaps="false"
+        android:background="@drawable/button_primary"
+        android:backgroundTint="@null"
+        android:enabled="false"
+        android:alpha="0.5"/>
 
     <!-- Return Home Button -->
     <Button
         android:id="@+id/returnHomeButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Return Home"/>
+        android:minHeight="56dp"
+        android:text="Return Home"
+        android:textColor="@color/dark_brown"
+        android:textAllCaps="false"
+        android:background="@drawable/button_selector"
+        android:backgroundTint="@null"/>
 
 </LinearLayout>
