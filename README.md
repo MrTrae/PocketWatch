@@ -1,95 +1,116 @@
 # PocketWatch — Educational Gaming Platform
 
-### Jack and the Beanstalk | Android Prototype v0.1.0
+*Transforming study material into interactive learning experiences.*
 
 **Developer:** Trevor Hancock  
-**Development Status:** Initial Prototype  
+**Development Status:** Active Development — Alpha  
+**Current Version:** v0.1.0  
 **Platform:** Android  
 **License:** Proprietary — All Rights Reserved
 
-## Project Overview
+---
 
-PocketWatch is an independently developed educational gaming platform designed to improve learner engagement, knowledge retention, and independent learning through interactive gameplay.
+## Download PocketWatch
 
-Jack and the Beanstalk represents the first Android implementation of the PocketWatch platform. Players progress through a virtual beanstalk by correctly answering questions associated with their selected study material.
+Experience the first playable release of PocketWatch: Jack and the Beanstalk.
 
-The application combines educational content, interactive gameplay, and performance measurements to provide an alternative to traditional study methods.
+[![Download PocketWatch](https://img.shields.io/badge/Download-PocketWatch_Alpha-228B22?style=for-the-badge&logo=android)](https://github.com/MrTrae/PocketWatch/releases)
 
-## Project Objectives
+PocketWatch is currently in early development. Features, functionality, and gameplay mechanics will evolve throughout the development lifecycle.
 
-- Improve learner engagement through interactive gameplay.
-- Reinforce knowledge through active recall.
-- Provide immediate educational feedback.
-- Measure learner performance.
-- Distinguish assisted learning from independent knowledge recall.
+---
 
-## Application Features
+## About PocketWatch
 
-- Interactive multiple-choice gameplay.
-- JSON-based study guide selection.
-- Dynamic 20-level beanstalk progression.
-- Canvas-based graphical rendering.
-- Correct and incorrect answer feedback.
-- Audio feedback.
-- Accelerometer-based Shake for Hint functionality.
-- Accuracy and hint usage tracking.
-- Independent recall measurements.
-- Local storage of completed study-session results.
+PocketWatch is an independently developed educational gaming platform designed to transform traditional study material into engaging, interactive learning experiences.
+The platform combines educational content, game mechanics, and measurable performance to encourage independent learning, improve knowledge retention, and make studying more rewarding.
 
-## Technologies
+Rather than relying exclusively on traditional memorization techniques, PocketWatch aims to create an environment where learners actively participate in their educational development through gameplay, progression, and achievement.
 
-| Technology | Purpose |
-|---|---|
-| Java | Application logic |
-| XML | User interface design |
-| Android SDK | Mobile application development |
-| JSON | Structured educational content |
-| Canvas API | Graphical rendering |
-| SensorManager | Accelerometer integration |
-| SharedPreferences | Local data persistence |
-| Gradle | Build automation |
-| JUnit | Unit testing |
-| Git | Version control |
-| GitHub | Repository and release management |
+## Our Mission
+
+To make independent learning more engaging, measurable, and rewarding through interactive educational gaming.
+
+PocketWatch is being developed around five core principles:
+
+- **Engagement:** Encourage consistent participation through interactive gameplay.
+- **Active Recall:** Reinforce knowledge by challenging learners to retrieve information.
+- **Progression:** Reward educational accomplishments through meaningful game mechanics.
+- **Performance Measurement:** Help learners understand their strengths and weaknesses.
+- **Independent Learning:** Provide learners with tools to take greater ownership of their educational development.
+
+## Who Is PocketWatch For?
+
+PocketWatch is initially being developed for:
+
+- Independent learners.
+- Professional certification candidates.
+- College and university students.
+- Individuals seeking alternative study methods.
+- Lifelong learners.
+
+The long-term vision includes expanding the platform to support educators, parents, and homeschooling environments.
+
+## Current Game — Jack and the Beanstalk
+
+Jack and the Beanstalk represents the first playable Android implementation of the PocketWatch platform.
+Players progress through a virtual beanstalk by correctly answering questions associated with their selected study material. Correct answers advance the player, while incorrect answers introduce setbacks and opportunities to reinforce knowledge.
+
+The game combines educational challenges with progression mechanics to create a more interactive studying experience.
+
+### Current Features
+
+- Interactive educational gameplay.
+- Selectable study guides.
+- Progressive beanstalk challenges.
+- Immediate answer feedback.
+- Interactive audio and graphical elements.
+- Shake for Hint functionality.
+- Study-session performance tracking.
+- Locally saved study results.
+
 
 ## Installation
 
-1. Navigate to the Releases section of this repository.
-2. Select version v0.1.0.
-3. Download PocketWatch-v0.1.0.apk.
-4. Install the application on a compatible Android device or emulator.
-5. Launch PocketWatch and select an available study guide.
+1. Navigate to the [PocketWatch Releases](https://github.com/MrTrae/PocketWatch/releases) page.
+2. Select the desired application release.
+3. Download the APK file from the Assets section.
+4. Open the downloaded APK on a compatible Android device.
+5. Allow installation from the download source if prompted.
+6. Install and launch PocketWatch.
+7. Select an available study guide and begin playing.
 
-Android may require permission to install applications from external sources.
+PocketWatch is currently distributed directly through GitHub Releases.
+
+## Security and Application Integrity
+
+PocketWatch release APKs are digitally signed using a dedicated application signing key.
+Published releases include SHA-256 checksums that allow users to verify the integrity of downloaded application files.
+
+
+## Testing and Quality Assurance
+
+PocketWatch development incorporates functional testing, application verification, and continuous improvement.
+
 
 ## Documentation
 
-Additional project documentation is available through the repository Wiki, including the project overview, application screenshots, and development reflection.
+Additional information about PocketWatch is available through the [Project Wiki](https://github.com/MrTrae/PocketWatch/wiki).
 
-## Testing and Validation
+Documentation includes product information, application screenshots, technical details, and development progress.
+Additional product information, application screenshots, and user guidance are available through the repository Wiki.
 
-The initial Android prototype was evaluated using:
+## Feedback and Issue Reporting
 
-- Android Studio Emulator
-- Android Debug Bridge (ADB)
-- Logcat
-- Gradle build verification
-- Java unit testing
-- Manual gameplay testing
-- Accelerometer simulation
-- APK installation verification
+Users are encouraged to report application defects, usability concerns, and suggestions through [GitHub Issues](https://github.com/MrTrae/PocketWatch/issues).
 
-## Development Status
-
-PocketWatch v0.1.0 represents an initial functional prototype developed for academic evaluation and professional demonstration.
-
-The application remains under independent development and is not currently intended for production deployment.
+When reporting an issue, please include the application version, Android version, a description of the issue, and screenshots where applicable.
 
 ## About the Developer
 
-Trevor Hancock a systems engineer, veteran, and software designer  with professional experience in infrastructure engineering, systems administration, automation, and technology integration.
+Trevor Hancock is a systems engineer, United States Navy veteran, and independent software developer with professional experience in infrastructure engineering, systems administration, automation, cybersecurity, and technology integration.
 
-PocketWatch represents an independent software development initiative combining professional technical experience with an interest in educational technology.
+PocketWatch represents an independent software development initiative combining professional technical experience, software engineering, and an interest in educational technology.
 
 ## Copyright and Intellectual Property
 
@@ -97,8 +118,14 @@ Copyright © 2026 Trevor Hancock. All rights reserved.
 
 PocketWatch is a proprietary educational gaming platform independently developed by Trevor Hancock.
 
-This repository is publicly available for academic evaluation and professional portfolio demonstration. Public availability does not constitute an open-source license or a transfer of intellectual property rights.
+This repository is publicly available for product distribution, development transparency, technical documentation, and professional demonstration.
+
+Public availability does not constitute an open-source license or a transfer of intellectual property rights.
 
 Except as permitted by applicable law, applicable third-party licenses, or the accompanying LICENSE file, reproduction, redistribution, modification, and commercialization of proprietary materials require prior written permission from the copyright holder.
 
 See the LICENSE file for additional information.
+
+---
+
+**PocketWatch — Making every study session an opportunity for progression.**
